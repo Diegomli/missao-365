@@ -21,7 +21,7 @@ Não é necessário instalar Node, banco de dados ou servidor. O estado da respo
 
 **Checagem textual:** a localização e a afirmação sobre Enoque correspondem a Gênesis 5:21–24. A pergunta não depende de uma tradução específica porque não reproduz o texto integral de uma versão bíblica.
 
-**Alinhamento editorial:** a proposta respeita a Escritura como autoridade e evita afirmar detalhes que o trecho não informa. A Declaração Doutrinária da CBB deve orientar a linha editorial geral; este item é uma pergunta factual de leitura bíblica, não uma exposição de doutrina. Ainda requer leitura final de um revisor humano batista antes de publicação pública. Ver `docs/CONTEUDO-E-REVISAO.md`.
+**Alinhamento editorial:** a proposta respeita a Escritura como autoridade e evita afirmar detalhes que o trecho não informa. A Declaração Doutrinária da CBB deve orientar a linha editorial geral; este item é uma pergunta factual de leitura bíblica, não uma exposição de doutrina. Ainda requer leitura final de um revisor humano batista antes de aprovação editorial. Consulte `docs/CONTEUDO-E-REVISAO.md` e o padrão obrigatório em `docs/PADRAO-EDITORIAL.md`.
 
 ## Publicação gratuita pelo GitHub Pages
 
@@ -53,6 +53,7 @@ missao365_mvp/
 └── docs/
     ├── BACKLOG-E-VALIDACAO.md
     ├── CONTEUDO-E-REVISAO.md
+    ├── PADRAO-EDITORIAL.md
     └── PESQUISA-PUBLICA-E-LICENCAS.md
 ```
 
