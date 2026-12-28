@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b2b">
+<meta name="description" content="Missão 365 — uma pergunta bíblica por dia, com contexto histórico e explicação.">
+<title>Missão 365 | Pergunta do dia</title>
+<style>
+:root{--navy:#101b2b;--navy2:#18283d;--gold:#d5ad62;--cream:#f7f3ea;--ink:#172235;--muted:#657184;--green:#176b4b;--red:#a23b3b}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:white;padding:25px 18px 32px}
+.wrap{max-width:760px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid #b99553;border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:23px}
+.brand strong{letter-spacing:.13em;font-size:14px}.brand small{display:block;color:#c7d0dc;font-size:11px;letter-spacing:.08em}
+.hero{padding-top:28px}.eyebrow{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}.hero h1{font:600 clamp(29px,6vw,42px)/1.12 Georgia,serif;margin:8px 0}.hero p{margin:0;color:#d4dce6;max-width:550px}
+main{padding:0 16px 48px}.card{max-width:760px;margin:-16px auto 0;background:white;border-radius:18px;padding:clamp(20px,5vw,34px);box-shadow:0 14px 40px #15223814;border:1px solid #e8e3d9}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.pill{background:#f5eddc;color:#7a5a21;padding:5px 9px;border-radius:99px}
+h2{font:600 clamp(22px,4.5vw,30px)/1.25 Georgia,serif;margin:22px 0}
+.options{display:grid;gap:10px;margin:22px 0}.option{width:100%;text-align:left;border:1px solid #dfe3e8;border-radius:12px;padding:14px 15px;background:#fff;color:var(--ink);font:inherit;cursor:pointer;display:flex;gap:12px;align-items:center;transition:.15s}.option:hover:not(:disabled){border-color:var(--gold);background:#fffcf5}.letter{width:29px;height:29px;flex:none;border-radius:9px;background:#f1f3f5;display:grid;place-items:center;font-weight:800;font-size:13px}.option:disabled{cursor:default}.option.correct{border-color:#8bc3a6;background:#f0faf4}.option.correct .letter{background:var(--green);color:white}.option.wrong{border-color:#e0a2a2;background:#fff5f5}.option.wrong .letter{background:var(--red);color:white}
+.feedback{display:none;border-radius:13px;padding:16px;margin-top:18px}.feedback.show{display:block}.feedback.good{background:#eff8f2;border:1px solid #cce6d5}.feedback.bad{background:#fff5f4;border:1px solid #efd0cd}.feedback strong{display:block;margin-bottom:5px}.ref{font-weight:800;color:#785a24;margin-top:10px}
+.note{font-size:13px;color:var(--muted);border-top:1px solid #ece8df;margin-top:24px;padding-top:17px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:10px;padding:12px 16px;font:700 14px system-ui;cursor:pointer}.primary{background:var(--navy);color:white}.secondary{background:#f0eee8;color:var(--ink)}
+footer{max-width:760px;margin:20px auto 0;padding:0 18px;color:#77808c;font-size:12px;text-align:center}
+@media(min-width:700px){header{padding-top:32px}.hero{padding-top:35px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><div class="mark">✦</div><div><strong>MISSÃO 365</strong><small>CONHECER A PALAVRA • APROFUNDAR A FÉ</small></div></div>
+  <div class="hero"><div class="eyebrow">Desafio bíblico diário</div><h1>Uma pergunta.<br>Um novo aprendizado.</h1><p>Conheça o contexto das Escrituras, teste seu conhecimento e avance um dia de cada vez.</p></div>
+</div></header>
+<main><section class="card" aria-labelledby="question">
+  <div class="meta"><span>Estudo histórico</span><span class="pill">Nível básico</span></div>
+  <h2 id="question">Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus?</h2>
+  <div class="options" id="options">
+    <button class="option" data-index="0"><span class="letter">A</span><span>Gênesis 4</span></button>
+    <button class="option" data-index="1"><span class="letter">B</span><span>Gênesis 5</span></button>
+    <button class="option" data-index="2"><span class="letter">C</span><span>Gênesis 6</span></button>
+    <button class="option" data-index="3"><span class="letter">D</span><span>Gênesis 7</span></button>
+  </div>
+  <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+  <div class="actions"><button class="btn secondary" id="reset" type="button">Refazer desafio</button><button class="btn primary" id="share" type="button">Compartilhar desafio</button></div>
+  <div class="note"><strong>Referência:</strong> Gênesis 5:21–24.<br><strong>Critério editorial:</strong> leitura histórico-contextual, com compromisso com a autoridade das Escrituras e revisão doutrinária alinhada à Declaração Doutrinária da Convenção Batista Brasileira.</div>
+</section>
+<footer>Missão 365 • Protótipo gratuito de validação • Conteúdo demonstrativo sujeito à revisão editorial antes da publicação.</footer></main>
+<script>
+(() => {
+  const correct = 1;
+  const buttons = [...document.querySelectorAll(".option")];
+  const feedback = document.getElementById("feedback");
+  let answered = false;
+  function choose(index){
+    if(answered) return;
+    answered = true;
+    buttons.forEach((b,i)=>{
+      b.disabled = true;
+      if(i === correct) b.classList.add("correct");
+      else if(i === index) b.classList.add("wrong");
+    });
+    const ok = index === correct;
+    feedback.className = "feedback show " + (ok ? "good" : "bad");
+    feedback.innerHTML = ok
+      ? "<strong>Resposta correta!</strong>A genealogia de Gênesis 5 apresenta Enoque na linhagem de Sete. O texto destaca que Enoque andou com Deus e relata que Deus o tomou."
+      : "<strong>Não foi dessa vez.</strong>A resposta correta é Gênesis 5. Nesse capítulo, a genealogia apresenta Enoque na linhagem de Sete e registra que ele andou com Deus.";
+    feedback.innerHTML += '<div class="ref">Leia: Gênesis 5:21–24</div>';
+    try { localStorage.setItem("missao365-enoch-answer", JSON.stringify({correct:ok,at:new Date().toISOString()})); } catch(e) {}
+  }
+  buttons.forEach(b=>b.addEventListener("click",()=>choose(Number(b.dataset.index))));
+  document.getElementById("reset").addEventListener("click",()=>{
+    answered=false;feedback.className="feedback";feedback.textContent="";
+    buttons.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong")});
+  });
+  document.getElementById("share").addEventListener("click",async()=>{
+    const text="Desafio Missão 365: Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus? A) Gênesis 4 B) Gênesis 5 C) Gênesis 6 D) Gênesis 7. Referência: Gênesis 5:21–24.";
+    try { if(navigator.share) await navigator.share({title:"Missão 365",text}); else if(navigator.clipboard){await navigator.clipboard.writeText(text);alert("Desafio copiado para compartilhar!");} else alert(text); } catch(e) {}
+  });
+})();
+</script>
+</body></html>
