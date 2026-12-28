@@ -72,7 +72,7 @@ footer{max-width:760px;margin:20px auto 0;padding:0 18px;color:#77808c;font-size
     buttons.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong")});
   });
   document.getElementById("share").addEventListener("click",async()=>{
-    const text="Desafio Missão 365: Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus? A) Gênesis 4 B) Gênesis 5 C) Gênesis 6 D) Gênesis 7. Responda e confira a explicação!";
+    const text="📖 MISSÃO 365 — Um desafio para fortalecer seu conhecimento bíblico!\n\nVocê está convidado(a) a participar: responda à pergunta do dia, confira a explicação e aprofunde seu conhecimento da Palavra de Deus.\n\n👉 Acesse agora: https://diegomli.github.io/missao-365/\n\nCompartilhe com amigos e familiares. Vamos aprender a Bíblia juntos!";
     try { if(navigator.share) await navigator.share({title:"Missão 365",text}); else if(navigator.clipboard){await navigator.clipboard.writeText(text);alert("Desafio copiado para compartilhar!");} else alert(text); } catch(e) {}
   });
 })();
