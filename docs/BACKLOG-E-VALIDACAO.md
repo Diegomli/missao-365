@@ -10,7 +10,8 @@
 
 ## P1 — validação do hábito, sem cobrar
 
-- [ ] Criar 7 perguntas originais após revisão, não apenas gerar em lote por IA.
+- [x] Preparar rascunho editorial de 7 perguntas em `docs/SEMANA-01-BANCO-EDITORIAL.md` (aguardando revisão humana; não equivale a aprovação/publicação).
+- [ ] Revisar as 7 fichas com revisor bíblico e teológico batista antes de integrar ao aplicativo.
 - [ ] Implementar seleção diária determinística e navegação entre dias, com fuso horário claramente definido.
 - [ ] Criar botão de feedback editorial (“encontrei erro”); não coletar dados pessoais nesta fase.
 - [ ] Rodar teste moderado com 10–15 pessoas voluntárias de diferentes faixas de familiaridade bíblica.
