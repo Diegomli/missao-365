@@ -48,3 +48,8 @@ Fonte institucional: https://convencaobatista.com.br/site/pagina.php?MEN_ID=22
 4. Não inventar datas, costumes ou arqueologia; citar fonte confiável quando usados.
 5. Não copiar texto de traduções protegidas. Preferir referências; se reproduzir versículos, documentar licença, versão, extensão e atribuição antes da publicação.
 6. Não usar IA como única instância de aprovação teológica.
+
+
+## Padrão obrigatório para novos conteúdos
+
+A partir da versão 1.0, toda nova pergunta deve seguir a ficha, a ordem de apresentação e o checklist definidos em [PADRAO-EDITORIAL.md](PADRAO-EDITORIAL.md). Nenhuma pergunta deve ser considerada aprovada apenas porque foi gerada ou revisada por IA. A aprovação humana batista continua pendente para o piloto Enoque e será necessária para novos itens.
