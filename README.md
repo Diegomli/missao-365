@@ -54,12 +54,13 @@ missao365_mvp/
     ├── BACKLOG-E-VALIDACAO.md
     ├── CONTEUDO-E-REVISAO.md
     ├── PADRAO-EDITORIAL.md
-    └── PESQUISA-PUBLICA-E-LICENCAS.md
+    ├── PESQUISA-PUBLICA-E-LICENCAS.md
+    └── SEMANA-01-BANCO-EDITORIAL.md
 ```
 
 ## Limitações atuais
 
-- Apenas uma pergunta estática; não existe calendário automático de 365 dias.
+- O aplicativo ainda apresenta apenas uma pergunta estática; o banco editorial preliminar da primeira semana está em `docs/SEMANA-01-BANCO-EDITORIAL.md`, sem integração ao jogo nem aprovação humana.
 - Sem painel editorial, banco de perguntas, conta, ranking, analytics, sincronização ou backend.
 - O botão “Refazer desafio” reinicia a pergunta atual; não avança para outro dia.
 - Não foi publicado em domínio público nem testado em aparelhos físicos nesta entrega.
