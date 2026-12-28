@@ -130,4 +130,4 @@ versao: 1
 
 ## 8. Status do piloto Enoque
 
-O desafio de Enoque é um protótipo funcional e exemplo inicial da sequência pergunta → resposta → leitura → contexto. A ficha editorial e a aprovação humana formal ainda precisam ser concluídas antes de tratar o item como conteúdo aprovado para publicação. O texto bíblico exibido no protótipo deve passar por conferência da edição e da licença exatas antes da divulgação pública.
+O desafio de Enoque é um protótipo funcional e exemplo inicial da sequência pergunta → resposta → leitura → contexto. A ficha editorial e a aprovação humana formal ainda precisam ser concluídas antes de tratar o item como conteúdo aprovado para publicação. O trecho bíblico integral foi removido do protótipo enquanto a licença da edição não é confirmada; a tela mantém a referência e orienta o participante a consultar sua própria Bíblia. Qualquer reprodução futura depende da conferência e do registro da licença e da atribuição exatas.
