@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://diegomli.github.io/missao-365/schemas/pergunta.schema.json",
+  "title": "Missão 365 — Pergunta bíblica",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "titulo",
+    "livro",
+    "referencia_principal",
+    "tema",
+    "dificuldade",
+    "pergunta",
+    "alternativas",
+    "resposta_correta",
+    "justificativa",
+    "leitura",
+    "contexto_historico_literario",
+    "explicacao_teologica",
+    "aplicacao_pratica",
+    "referencias_cruzadas",
+    "revisoes",
+    "status",
+    "versao"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^BIB-[0-9]{3,}$"
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 3
+    },
+    "livro": {
+      "type": "string",
+      "minLength": 2
+    },
+    "referencia_principal": {
+      "type": "string",
+      "minLength": 3
+    },
+    "tema": {
+      "type": "string",
+      "minLength": 2
+    },
+    "dificuldade": {
+      "enum": [
+        "basico",
+        "intermediario",
+        "avancado"
+      ]
+    },
+    "pergunta": {
+      "type": "string",
+      "minLength": 10
+    },
+    "alternativas": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "texto"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-F]$"
+          },
+          "texto": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "resposta_correta": {
+      "type": "string",
+      "pattern": "^[A-F]$"
+    },
+    "justificativa": {
+      "type": "string",
+      "minLength": 10
+    },
+    "leitura": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "referencia",
+        "traducao",
+        "edicao",
+        "licenca",
+        "atribuicao"
+      ],
+      "properties": {
+        "referencia": {
+          "type": "string"
+        },
+        "traducao": {
+          "type": "string"
+        },
+        "edicao": {
+          "type": "string"
+        },
+        "licenca": {
+          "type": "string"
+        },
+        "atribuicao": {
+          "type": "string"
+        }
+      }
+    },
+    "contexto_historico_literario": {
+      "type": "string"
+    },
+    "explicacao_teologica": {
+      "type": "string"
+    },
+    "aplicacao_pratica": {
+      "type": "string"
+    },
+    "referencias_cruzadas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "referencia",
+          "relacao"
+        ],
+        "properties": {
+          "referencia": {
+            "type": "string"
+          },
+          "relacao": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fontes_externas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "revisoes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "biblica",
+        "historica",
+        "teologica_batista",
+        "pedagogica",
+        "direitos"
+      ],
+      "properties": {
+        "biblica": {
+          "enum": [
+            "pendente",
+            "aprovada",
+            "ajustes_solicitados"
+          ]
+        },
+        "historica": {
+          "enum": [
+            "pendente",
+            "aprovada",
+            "ajustes_solicitados"
+          ]
+        },
+        "teologica_batista": {
+          "enum": [
+            "pendente",
+            "aprovada",
+            "ajustes_solicitados"
+          ]
+        },
+        "pedagogica": {
+          "enum": [
+            "pendente",
+            "aprovada",
+            "ajustes_solicitados"
+          ]
+        },
+        "direitos": {
+          "enum": [
+            "pendente",
+            "aprovada",
+            "nao_aplicavel",
+            "ajustes_solicitados"
+          ]
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "rascunho",
+        "em_revisao",
+        "ajustes_solicitados",
+        "aprovado",
+        "publicado",
+        "retirado"
+      ]
+    },
+    "versao": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "revisado_por": {
+      "type": "string"
+    },
+    "data_aprovacao": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "aprovado",
+              "publicado"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "revisado_por",
+          "data_aprovacao"
+        ],
+        "properties": {
+          "revisoes": {
+            "properties": {
+              "biblica": {
+                "const": "aprovada"
+              },
+              "historica": {
+                "const": "aprovada"
+              },
+              "teologica_batista": {
+                "const": "aprovada"
+              },
+              "pedagogica": {
+                "const": "aprovada"
+              },
+              "direitos": {
+                "enum": [
+                  "aprovada",
+                  "nao_aplicavel"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
