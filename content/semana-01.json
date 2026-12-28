@@ -1,0 +1,451 @@
+{
+  "projeto": "Missão 365",
+  "colecao_id": "SEMANA-01",
+  "titulo": "As origens e o começo da história de Noé",
+  "versao": 1,
+  "status_colecao": "rascunho",
+  "observacao": "Conteúdo preliminar convertido do banco editorial. Nenhuma pergunta está aprovada para publicação. Referências bíblicas apenas; não reproduzir texto integral de traduções sem licença confirmada.",
+  "perguntas": [
+    {
+      "id": "BIB-001",
+      "titulo": "Deus, o Criador",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 1:1–5",
+      "tema": "Criação",
+      "dificuldade": "basico",
+      "pergunta": "Segundo Gênesis 1:1, o que Deus criou no princípio?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "O ser humano e os animais"
+        },
+        {
+          "id": "B",
+          "texto": "Os céus e a terra"
+        },
+        {
+          "id": "C",
+          "texto": "O sol e a lua"
+        },
+        {
+          "id": "D",
+          "texto": "O jardim do Éden"
+        }
+      ],
+      "resposta_correta": "B",
+      "justificativa": "Gênesis 1:1 abre o relato afirmando que Deus criou os céus e a terra. Os demais elementos aparecem no desenvolvimento do relato da criação.",
+      "leitura": {
+        "referencia": "Gênesis 1:1–5; contexto ampliado: Gênesis 1:1–2:3",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "O livro começa com uma declaração sobre Deus como Criador e, em seguida, apresenta a organização do mundo em uma sequência literária estruturada. A pergunta limita-se à afirmação de abertura e não depende de resolver debates sobre a relação entre os dias da criação e modelos científicos contemporâneos.",
+      "explicacao_teologica": "A criação é atribuída a Deus; o texto não apresenta o universo como divino nem como independente do Criador. A Declaração Doutrinária da CBB trata Deus como Criador e Senhor. A forma de interpretar a duração e a sequência dos dias é assunto que pode exigir explicitação da posição editorial adotada, sem transformar uma questão de leitura básica em controvérsia não necessária.",
+      "aplicacao_pratica": "A confissão de Deus como Criador convida à gratidão, à humildade e à responsabilidade no cuidado da criação, sem confundir criatura e Criador.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Salmo 24:1–2",
+          "relacao": "A terra pertence ao Senhor porque ele a fundou."
+        },
+        {
+          "referencia": "João 1:1–3",
+          "relacao": "O prólogo de João relaciona a criação à Palavra."
+        },
+        {
+          "referencia": "Colossenses 1:16–17",
+          "relacao": "Todas as coisas são apresentadas como criadas por meio de Cristo e para ele."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-002",
+      "titulo": "A ordem dada no jardim",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 2:8–17",
+      "tema": "Jardim do Éden e responsabilidade humana",
+      "dificuldade": "basico",
+      "pergunta": "De qual árvore Deus ordenou que o homem não comesse?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Da árvore da vida"
+        },
+        {
+          "id": "B",
+          "texto": "Da árvore do conhecimento do bem e do mal"
+        },
+        {
+          "id": "C",
+          "texto": "De todas as árvores do jardim"
+        },
+        {
+          "id": "D",
+          "texto": "Da oliveira"
+        }
+      ],
+      "resposta_correta": "B",
+      "justificativa": "Em Gênesis 2:16–17, Deus permite ao homem comer das árvores do jardim, mas proíbe comer da árvore do conhecimento do bem e do mal.",
+      "leitura": {
+        "referencia": "Gênesis 2:8–17; contexto: Gênesis 2:4–25",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "O capítulo apresenta o jardim, a colocação do homem nele e a ordem divina. A proibição aparece junto da ampla permissão para comer das árvores do jardim; por isso, não deve ser apresentada como se Deus tivesse proibido toda alimentação no jardim.",
+      "explicacao_teologica": "A narrativa apresenta o ser humano como criatura que recebe vida, tarefa e limites de Deus. A ordem torna clara a responsabilidade humana diante da palavra divina. A leitura batista deve tratar a desobediência subsequente no contexto da queda, sem atribuir à árvore poderes mágicos que o texto não descreve.",
+      "aplicacao_pratica": "A liberdade humana não elimina a responsabilidade de ouvir e obedecer a Deus. O texto convida a considerar como recebemos os limites estabelecidos pelo Criador.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Gênesis 3:1–7",
+          "relacao": "A tentação e a transgressão da ordem."
+        },
+        {
+          "referencia": "Romanos 5:12–19",
+          "relacao": "Paulo relaciona a entrada do pecado à desobediência de Adão."
+        },
+        {
+          "referencia": "Tiago 1:13–15",
+          "relacao": "Reflexão sobre tentação e desejo, sem substituir o relato de Gênesis."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-003",
+      "titulo": "Caim e Abel",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 4:1–16",
+      "tema": "Pecado, conflito e responsabilidade",
+      "dificuldade": "basico",
+      "pergunta": "Quem Caim matou, segundo Gênesis 4?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Adão"
+        },
+        {
+          "id": "B",
+          "texto": "Noé"
+        },
+        {
+          "id": "C",
+          "texto": "Abel"
+        },
+        {
+          "id": "D",
+          "texto": "Sete"
+        }
+      ],
+      "resposta_correta": "C",
+      "justificativa": "Gênesis 4:8 relata que Caim se levantou contra seu irmão Abel e o matou.",
+      "leitura": {
+        "referencia": "Gênesis 4:1–16",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "O episódio vem depois da expulsão do jardim e apresenta os filhos de Adão e Eva. O texto menciona as ocupações dos irmãos e suas ofertas, o desagrado de Caim, a advertência divina e o assassinato. A passagem também registra a pergunta de Deus sobre Abel e a resposta de Caim.",
+      "explicacao_teologica": "A narrativa mostra a gravidade do pecado e a responsabilidade humana pelo próximo. A advertência de Gênesis 4:7 antecede o crime; o texto não autoriza reduzir o episódio a uma simples disputa entre profissões ou afirmar que Deus rejeitou Abel como pessoa.",
+      "aplicacao_pratica": "O texto chama o leitor a levar a sério a ira, a inveja e a responsabilidade pelo próximo, buscando tratar o conflito diante de Deus antes que se transforme em violência.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Gênesis 4:6–10",
+          "relacao": "Advertência, assassinato e pergunta de Deus."
+        },
+        {
+          "referencia": "Hebreus 11:4",
+          "relacao": "Abel é lembrado no contexto da fé."
+        },
+        {
+          "referencia": "1 João 3:11–12",
+          "relacao": "Contraste entre o amor fraternal e a atitude de Caim."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-004",
+      "titulo": "O nascimento de Sete",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 4:17–26",
+      "tema": "Continuidade da linhagem",
+      "dificuldade": "basico",
+      "pergunta": "Qual filho é mencionado por Eva após a morte de Abel, em Gênesis 4:25?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Caim"
+        },
+        {
+          "id": "B",
+          "texto": "Jabal"
+        },
+        {
+          "id": "C",
+          "texto": "Sete"
+        },
+        {
+          "id": "D",
+          "texto": "Enos"
+        }
+      ],
+      "resposta_correta": "C",
+      "justificativa": "Gênesis 4:25 registra o nascimento de Sete. O versículo apresenta o nascimento no contexto da morte de Abel e da saída de Caim da narrativa familiar.",
+      "leitura": {
+        "referencia": "Gênesis 4:17–26; genealogia: Gênesis 5:1–8",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "O capítulo 4 apresenta diferentes descendentes de Adão e Eva. No final, a narrativa volta a Adão e Eva e introduz Sete; Gênesis 5 acompanha a linhagem que passa por Sete e Enos. O texto não diz que Sete substitui Abel em todos os sentidos, mas registra que Eva o recebeu no contexto da perda de Abel.",
+      "explicacao_teologica": "A genealogia mantém a narrativa da família humana e prepara a sequência de Gênesis 5. É importante não afirmar que a linhagem de Sete era individualmente sem pecado ou que todos os seus descendentes eram fiéis: o próprio texto posterior apresenta uma humanidade marcada pelo pecado.",
+      "aplicacao_pratica": "Mesmo em meio ao luto e às consequências do pecado, a narrativa continua. O leitor pode refletir sobre esperança e continuidade sem transformar o nascimento de Sete em uma promessa específica que o texto não faz.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Gênesis 5:1–8",
+          "relacao": "A genealogia de Adão por meio de Sete."
+        },
+        {
+          "referencia": "Lucas 3:38",
+          "relacao": "Sete aparece na genealogia de Jesus em Lucas."
+        },
+        {
+          "referencia": "Gênesis 4:8–16",
+          "relacao": "O contexto da morte de Abel e das consequências para Caim."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-005",
+      "titulo": "Enoque andou com Deus",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 5:18–24",
+      "tema": "Genealogia e comunhão com Deus",
+      "dificuldade": "basico",
+      "pergunta": "Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Gênesis 4"
+        },
+        {
+          "id": "B",
+          "texto": "Gênesis 5"
+        },
+        {
+          "id": "C",
+          "texto": "Gênesis 6"
+        },
+        {
+          "id": "D",
+          "texto": "Gênesis 7"
+        }
+      ],
+      "resposta_correta": "B",
+      "justificativa": "Gênesis 5:21–24 apresenta Enoque na genealogia, menciona Matusalém e destaca que Enoque andou com Deus; o relato diz que Deus o tomou.",
+      "leitura": {
+        "referencia": "Gênesis 5:18–24; contexto: Gênesis 5:1–32",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "Enoque aparece na linhagem de Sete, como filho de Jarede e pai de Matusalém. A expressão “andou com Deus” é destacada no breve relato. A passagem não fornece uma biografia detalhada de Enoque.",
+      "explicacao_teologica": "O texto apresenta Enoque como alguém cuja vida foi marcada por relacionamento com Deus. Hebreus 11:5 retoma o episódio e o relaciona à fé e ao testemunho de que agradara a Deus. Evitar especular sobre detalhes que Gênesis não informa.",
+      "aplicacao_pratica": "A fé não é apenas uma declaração verbal; ela envolve uma vida orientada para Deus. O desafio é refletir sobre constância e comunhão com Deus no cotidiano.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Hebreus 11:5–6",
+          "relacao": "Enoque, fé e o agradar a Deus."
+        },
+        {
+          "referencia": "Judas 14–15",
+          "relacao": "Referência a Enoque em outro contexto bíblico."
+        },
+        {
+          "referencia": "Gênesis 5:18–24",
+          "relacao": "Relato principal."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "pendente"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-006",
+      "titulo": "Noé e a arca",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 6:9–22",
+      "tema": "Corrupção humana, graça e preservação",
+      "dificuldade": "basico",
+      "pergunta": "Que construção Deus ordenou a Noé que fizesse para preservar sua família e os animais durante o dilúvio?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Uma torre"
+        },
+        {
+          "id": "B",
+          "texto": "Um altar de pedras preciosas"
+        },
+        {
+          "id": "C",
+          "texto": "Uma arca"
+        },
+        {
+          "id": "D",
+          "texto": "Um templo"
+        }
+      ],
+      "resposta_correta": "C",
+      "justificativa": "Gênesis 6:13–22 registra as instruções de Deus para Noé construir uma arca e descreve a resposta obediente de Noé.",
+      "leitura": {
+        "referencia": "Gênesis 6:9–22",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "A narrativa apresenta a condição da humanidade, a descrição de Noé e a instrução divina para a construção da arca. O texto informa dimensões e materiais; a pergunta não exige que o participante memorize essas especificações.",
+      "explicacao_teologica": "Gênesis apresenta Noé como alguém que achou favor diante do Senhor e descreve sua obediência à ordem recebida. A preservação narrada deve ser entendida dentro do relato bíblico sobre juízo e graça. Não transformar Noé em alguém sem pecado: Gênesis 9 também registra falhas posteriores.",
+      "aplicacao_pratica": "A resposta de Noé é descrita como obediência concreta à palavra de Deus. O texto convida a refletir sobre confiança e obediência, sem prometer que toda pessoa fiel será preservada de qualquer sofrimento físico.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Gênesis 6:5–8",
+          "relacao": "Condição humana, Noé e o favor do Senhor."
+        },
+        {
+          "referencia": "Hebreus 11:7",
+          "relacao": "A fé de Noé e sua resposta à advertência divina."
+        },
+        {
+          "referencia": "1 Pedro 3:20–21",
+          "relacao": "Referência posterior às pessoas preservadas por meio da água; interpretar no contexto do argumento de Pedro."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    },
+    {
+      "id": "BIB-007",
+      "titulo": "A chuva do dilúvio",
+      "livro": "Gênesis",
+      "referencia_principal": "Gênesis 7:6–24",
+      "tema": "O dilúvio",
+      "dificuldade": "basico",
+      "pergunta": "Por quantos dias e noites a chuva caiu sobre a terra, segundo Gênesis 7:12?",
+      "alternativas": [
+        {
+          "id": "A",
+          "texto": "Sete dias e noites"
+        },
+        {
+          "id": "B",
+          "texto": "Quarenta dias e quarenta noites"
+        },
+        {
+          "id": "C",
+          "texto": "Cem dias e cem noites"
+        },
+        {
+          "id": "D",
+          "texto": "Cento e cinquenta dias e noites"
+        }
+      ],
+      "resposta_correta": "B",
+      "justificativa": "Gênesis 7:12 informa que a chuva caiu sobre a terra durante quarenta dias e quarenta noites. O capítulo também menciona outros períodos, como os 150 dias em que as águas prevaleceram; são informações diferentes e não devem ser confundidas.",
+      "leitura": {
+        "referencia": "Gênesis 7:6–24; contexto: Gênesis 6:9–8:19",
+        "traducao": "",
+        "edicao": "",
+        "licenca": "Não reproduzida; apenas referência bíblica.",
+        "atribuicao": "Não aplicável."
+      },
+      "contexto_historico_literario": "O capítulo descreve a entrada na arca, o início do dilúvio, a subida das águas e a morte dos seres vivos fora da arca, conforme o relato. A pergunta distingue a duração da chuva (Gn 7:12) do período em que as águas prevaleceram (Gn 7:24).",
+      "explicacao_teologica": "A narrativa apresenta o dilúvio como juízo divino contra a corrupção humana e, ao mesmo tempo, relata a preservação de Noé e dos que estavam com ele na arca. Questões sobre extensão geográfica, cronologia e relação com registros antigos devem ser tratadas em material específico, com fontes e transparência sobre diferentes interpretações.",
+      "aplicacao_pratica": "O relato chama o leitor a considerar a seriedade do juízo de Deus, a necessidade de ouvir sua palavra e a graça demonstrada na preservação de Noé. A aplicação não deve ser usada para especular sobre desastres atuais ou condenar vítimas.",
+      "referencias_cruzadas": [
+        {
+          "referencia": "Gênesis 7:11–24",
+          "relacao": "Início e desenvolvimento do dilúvio."
+        },
+        {
+          "referencia": "Gênesis 8:1–19",
+          "relacao": "Deus se lembra de Noé e as águas recuam."
+        },
+        {
+          "referencia": "Mateus 24:37–39",
+          "relacao": "Jesus menciona os dias de Noé em seu ensino sobre vigilância; ler no contexto do discurso."
+        }
+      ],
+      "fontes_externas": [],
+      "revisoes": {
+        "biblica": "pendente",
+        "historica": "pendente",
+        "teologica_batista": "pendente",
+        "pedagogica": "pendente",
+        "direitos": "nao_aplicavel"
+      },
+      "status": "rascunho",
+      "versao": 1
+    }
+  ]
+}
