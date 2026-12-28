@@ -13,7 +13,7 @@ header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:white;p
 .wrap{max-width:760px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid #b99553;border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:23px}
 .brand strong{letter-spacing:.13em;font-size:14px}.brand small{display:block;color:#c7d0dc;font-size:11px;letter-spacing:.08em}
 .hero{padding-top:28px}.eyebrow{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}.hero h1{font:600 clamp(29px,6vw,42px)/1.12 Georgia,serif;margin:8px 0}.hero p{margin:0;color:#d4dce6;max-width:550px}
-main{padding:0 16px 48px}.card{max-width:760px;margin:-16px auto 0;background:white;border-radius:18px;padding:clamp(20px,5vw,34px);box-shadow:0 14px 40px #15223814;border:1px solid #e8e3d9}
+main{padding:0 16px 48px}.progress{max-width:760px;margin:18px auto 28px;display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px}.progress span{background:#fff;border:1px solid #e8e3d9;border-radius:10px;padding:8px 12px}.status{font-size:12px;color:var(--muted);margin-top:10px}.card{max-width:760px;margin:-16px auto 0;background:white;border-radius:18px;padding:clamp(20px,5vw,34px);box-shadow:0 14px 40px #15223814;border:1px solid #e8e3d9}
 .meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
 .pill{background:#f5eddc;color:#7a5a21;padding:5px 9px;border-radius:99px}
 h2{font:600 clamp(22px,4.5vw,30px)/1.25 Georgia,serif;margin:22px 0}
@@ -30,51 +30,171 @@ footer{max-width:760px;margin:20px auto 0;padding:0 18px;color:#77808c;font-size
   <div class="brand"><div class="mark">✦</div><div><strong>MISSÃO 365</strong><small>CONHECER A PALAVRA • APROFUNDAR A FÉ</small></div></div>
   <div class="hero"><div class="eyebrow">Desafio bíblico diário</div><h1>Uma pergunta.<br>Um novo aprendizado.</h1><p>Conheça o contexto das Escrituras, teste seu conhecimento e avance um dia de cada vez.</p></div>
 </div></header>
-<main><section class="card" aria-labelledby="question">
-  <div class="meta"><span>Estudo histórico</span><span class="pill">Nível básico</span></div>
-  <h2 id="question">Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus?</h2>
-  <div class="options" id="options">
-    <button class="option" data-index="0"><span class="letter">A</span><span>Gênesis 4</span></button>
-    <button class="option" data-index="1"><span class="letter">B</span><span>Gênesis 5</span></button>
-    <button class="option" data-index="2"><span class="letter">C</span><span>Gênesis 6</span></button>
-    <button class="option" data-index="3"><span class="letter">D</span><span>Gênesis 7</span></button>
-  </div>
+<main>
+<div class="progress" aria-label="Seu progresso">
+  <span id="progress-count">Jornada: 0 desafios concluídos</span>
+  <span id="progress-streak">Sequência atual: 0 dias</span>
+</div>
+<section class="card" aria-labelledby="question">
+  <div class="meta"><span id="question-meta">Desafio diário</span><span class="pill" id="difficulty">Nível básico</span></div>
+  <h2 id="question">Carregando desafio...</h2>
+  <div class="options" id="options"></div>
   <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+  <div class="status" id="bank-status" aria-live="polite">Preparando conteúdo...</div>
   <div class="actions"><button class="btn secondary" id="reset" type="button">Refazer desafio</button><button class="btn primary" id="share" type="button">Compartilhar desafio</button></div>
-  <div class="note"><strong>Critério editorial:</strong> leitura histórico-contextual, com compromisso com a autoridade das Escrituras e revisão doutrinária alinhada à Declaração Doutrinária da Convenção Batista Brasileira.</div>
+  <div class="note"><strong>Critério editorial:</strong> leitura histórico-contextual, com compromisso com a autoridade das Escrituras e revisão doutrinária alinhada à Declaração Doutrinária da Convenção Batista Brasileira. O banco público aceita somente conteúdo aprovado por revisão humana.</div>
 </section>
-<footer>Missão 365 • Protótipo gratuito de validação • Conteúdo demonstrativo sujeito à revisão editorial antes da publicação.</footer></main>
+<footer>Missão 365 • Protótipo gratuito de validação • O progresso fica salvo somente neste dispositivo.</footer>
+</main>
 <script>
 (() => {
-  const correct = 1;
-  const buttons = [...document.querySelectorAll(".option")];
-  const feedback = document.getElementById("feedback");
-  let answered = false;
-  function choose(index){
-    if(answered) return;
-    answered = true;
-    buttons.forEach((b,i)=>{
-      b.disabled = true;
-      if(i === correct) b.classList.add("correct");
-      else if(i === index) b.classList.add("wrong");
-    });
-    const ok = index === correct;
-    feedback.className = "feedback show " + (ok ? "good" : "bad");
-    feedback.innerHTML = ok
-      ? "<strong>Resposta correta!</strong>A genealogia de Gênesis 5 apresenta Enoque na linhagem de Sete. O texto destaca que Enoque andou com Deus e relata que Deus o tomou."
-      : "<strong>Não foi dessa vez.</strong>A resposta correta é Gênesis 5. Nesse capítulo, a genealogia apresenta Enoque na linhagem de Sete e registra que ele andou com Deus.";
-    feedback.innerHTML += '<div class="reading"><h3>Leitura bíblica — Gênesis 5:21–24</h3><p>Leia esta passagem diretamente em sua Bíblia, na tradução de sua preferência. Observe especialmente as afirmações do texto sobre a vida de Enoque, sua comunhão com Deus e o relato de que Deus o tomou para si.</p><small>O Missão 365 apresenta a referência e uma explicação original. O texto integral de uma tradução bíblica será incluído somente após a confirmação da licença e da atribuição da edição utilizada.</small></div><section class="context"><h3>Entenda o contexto</h3><h4>1. Quem foi Enoque?</h4><p>Gênesis 5 apresenta a genealogia da linhagem de Sete, filho de Adão e Eva. Enoque aparece nessa sequência como filho de Jarede e pai de Matusalém. Contando a partir de Adão, ele é apresentado como a sétima geração nessa linhagem.</p><h4>2. O que significa “andou com Deus”?</h4><p>A expressão descreve uma vida de comunhão e relacionamento com Deus. O texto destaca essa característica duas vezes (Gênesis 5:22, 24), diferenciando Enoque na genealogia. O trecho não detalha todas as práticas de sua vida; por isso, devemos evitar acrescentar pormenores que a Escritura não informa.</p><h4>3. O que aconteceu com Enoque?</h4><p>Ao contrário da fórmula repetida sobre a morte dos demais antepassados nessa genealogia, o relato diz que Enoque “não apareceu mais, porquanto Deus para si o tomou” (Gênesis 5:24). Hebreus 11:5 retoma esse acontecimento e afirma que Enoque foi trasladado para não ver a morte, porque antes de ser trasladado obteve testemunho de que agradara a Deus.</p><h4>Para continuar o estudo</h4><ul><li>Gênesis 5:18–24 — o relato de Enoque na genealogia.</li><li>Hebreus 11:5–6 — a relação entre Enoque, fé e o agradar a Deus.</li><li>Judas 14–15 — outra referência bíblica a Enoque.</li></ul><p class="context-ref">Leia os textos no contexto de seus respectivos capítulos. Esta explicação procura resumir o que as passagens afirmam, sem transformar inferências em fatos bíblicos.</p></section><div class="ref">Referência principal: Gênesis 5:21–24</div>';
-    try { localStorage.setItem("missao365-enoch-answer", JSON.stringify({correct:ok,at:new Date().toISOString()})); } catch(e) {}
+  "use strict";
+  const DEMO = {
+    id: "DEMO-ENOQUE", titulo: "Enoque andou com Deus", tema: "Estudo histórico", dificuldade: "basico",
+    pergunta: "Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus?",
+    alternativas: [{id:"A",texto:"Gênesis 4"},{id:"B",texto:"Gênesis 5"},{id:"C",texto:"Gênesis 6"},{id:"D",texto:"Gênesis 7"}],
+    resposta_correta: "B",
+    justificativa: "Gênesis 5:21–24 apresenta Enoque na genealogia, menciona Matusalém e destaca que Enoque andou com Deus; o relato diz que Deus o tomou.",
+    leitura: {referencia:"Gênesis 5:18–24; contexto: Gênesis 5:1–32"},
+    contexto_historico_literario: "Enoque aparece na linhagem de Sete, como filho de Jarede e pai de Matusalém. A expressão “andou com Deus” é destacada no breve relato. A passagem não fornece uma biografia detalhada de Enoque.",
+    explicacao_teologica: "O texto apresenta Enoque como alguém cuja vida foi marcada por relacionamento com Deus. Hebreus 11:5 retoma o episódio e o relaciona à fé e ao testemunho de que agradara a Deus. Evite especular sobre detalhes que Gênesis não informa.",
+    aplicacao_pratica: "A fé não é apenas uma declaração verbal; ela envolve uma vida orientada para Deus. O desafio é refletir sobre constância e comunhão com Deus no cotidiano.",
+    referencias_cruzadas: [{referencia:"Hebreus 11:5–6",relacao:"Enoque, fé e o agradar a Deus."},{referencia:"Judas 14–15",relacao:"Referência a Enoque em outro contexto bíblico."}]
+  };
+  const $ = id => document.getElementById(id);
+  const questionEl=$("question"), optionsEl=$("options"), feedbackEl=$("feedback");
+  const todayKey = () => {
+    const d=new Date();
+    return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
+  };
+  const dayNumber = key => {
+    const [y,m,d]=key.split("-").map(Number);
+    return Math.floor(Date.UTC(y,m-1,d)/86400000);
+  };
+  const readHistory = () => {
+    try { return JSON.parse(localStorage.getItem("missao365-progress-v1") || "{}"); }
+    catch(e) { return {}; }
+  };
+  let history=readHistory(), currentQuestion=DEMO, currentDate=todayKey(), answered=false, demoMode=true;
+  function saveHistory(){
+    try { localStorage.setItem("missao365-progress-v1",JSON.stringify(history)); }
+    catch(e) { $("bank-status").textContent="Não foi possível salvar o progresso neste navegador."; }
+    updateProgress();
   }
-  buttons.forEach(b=>b.addEventListener("click",()=>choose(Number(b.dataset.index))));
-  document.getElementById("reset").addEventListener("click",()=>{
-    answered=false;feedback.className="feedback";feedback.textContent="";
-    buttons.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong")});
+  function updateProgress(){
+    const dates=Object.keys(history).filter(k=>history[k] && history[k].questionId);
+    $("progress-count").textContent="Jornada: "+dates.length+" "+(dates.length===1?"desafio concluído":"desafios concluídos");
+    let streak=0, cursor=new Date(); cursor.setHours(12,0,0,0);
+    let key=todayKey();
+    if(!history[key]) { cursor.setDate(cursor.getDate()-1); key=todayKeyFromDate(cursor); }
+    while(history[key] && history[key].questionId){streak++;cursor.setDate(cursor.getDate()-1);key=todayKeyFromDate(cursor);}
+    $("progress-streak").textContent="Sequência atual: "+streak+" "+(streak===1?"dia":"dias");
+  }
+  function todayKeyFromDate(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");}
+  function node(tag, className, text){
+    const el=document.createElement(tag);
+    if(className) el.className=className;
+    if(text!==undefined) el.textContent=text;
+    return el;
+  }
+  function appendSection(parent,title,body){
+    const section=node("section","context");
+    section.appendChild(node("h3","",title));
+    section.appendChild(node("p","",body));
+    parent.appendChild(section);
+  }
+  function showExplanation(q, selectedId, isCorrect){
+    feedbackEl.replaceChildren();
+    feedbackEl.className="feedback show "+(isCorrect?"good":"bad");
+    feedbackEl.appendChild(node("strong","",isCorrect?"Resposta correta!":"Vamos aprender com a resposta."));
+    feedbackEl.appendChild(node("p","", "Resposta correta: "+(q.alternativas.find(a=>a.id===q.resposta_correta)?.texto || q.resposta_correta)));
+    if(q.justificativa) feedbackEl.appendChild(node("p","",q.justificativa));
+    const reading=node("div","reading");
+    reading.appendChild(node("h3","","Leitura bíblica — "+(q.leitura?.referencia || q.referencia_principal || "Consulte sua Bíblia")));
+    reading.appendChild(node("p","","Leia a passagem diretamente em sua Bíblia, na tradução de sua preferência. O Missão 365 apresenta a referência e explicações originais; não reproduzimos texto integral de traduções sem licença confirmada."));
+    feedbackEl.appendChild(reading);
+    if(q.contexto_historico_literario) appendSection(feedbackEl,"Contexto histórico-literário",q.contexto_historico_literario);
+    if(q.explicacao_teologica) appendSection(feedbackEl,"Reflexão teológica",q.explicacao_teologica);
+    if(q.aplicacao_pratica) appendSection(feedbackEl,"Aplicação prática",q.aplicacao_pratica);
+    if(Array.isArray(q.referencias_cruzadas) && q.referencias_cruzadas.length){
+      const sec=node("section","context");sec.appendChild(node("h3","","Para continuar o estudo"));
+      const ul=document.createElement("ul");
+      q.referencias_cruzadas.forEach(r=>{const li=document.createElement("li");li.textContent=r.referencia+" — "+r.relacao;ul.appendChild(li);});
+      sec.appendChild(ul);feedbackEl.appendChild(sec);
+    }
+    feedbackEl.appendChild(node("div","ref","Referência principal: "+(q.referencia_principal || q.leitura?.referencia || "Consulte sua Bíblia")));
+  }
+  function render(q){
+    currentQuestion=q;answered=false;
+    questionEl.textContent=q.pergunta;
+    $("question-meta").textContent=q.tema || "Desafio diário";
+    $("difficulty").textContent="Nível "+(q.dificuldade==="avancado"?"avançado":q.dificuldade==="intermediario"?"intermediário":"básico");
+    optionsEl.replaceChildren();feedbackEl.replaceChildren();feedbackEl.className="feedback";
+    q.alternativas.forEach((a,i)=>{
+      const b=node("button","option");
+      b.type="button";b.appendChild(node("span","letter",a.id || String.fromCharCode(65+i)));
+      b.appendChild(node("span","",a.texto));b.addEventListener("click",()=>choose(a.id,b));
+      optionsEl.appendChild(b);
+    });
+    const previous=history[currentDate];
+    if(previous && previous.questionId===q.id && previous.version===(q.versao||1)){
+      const chosen=[...optionsEl.children].find(b=>b.textContent.includes(q.alternativas.find(a=>a.id===previous.answerId)?.texto || " "));
+      const button=[...optionsEl.children].find(b=>b.querySelector(".letter").textContent===(previous.answerId||""));
+      if(button) choose(previous.answerId,button,true);
+    }
+  }
+  function choose(answerId, clicked, restoring=false){
+    if(answered)return;answered=true;
+    const correct=answerId===currentQuestion.resposta_correta;
+    [...optionsEl.children].forEach(b=>{
+      b.disabled=true;
+      const id=b.querySelector(".letter").textContent;
+      if(id===currentQuestion.resposta_correta)b.classList.add("correct");
+      else if(id===answerId)b.classList.add("wrong");
+    });
+    showExplanation(currentQuestion,answerId,correct);
+    if(!restoring){
+      history[currentDate]={questionId:currentQuestion.id,version:currentQuestion.versao||1,answerId,correct,answeredAt:new Date().toISOString()};
+      saveHistory();
+    }
+  }
+  function eligible(q){
+    return q && (q.status==="aprovado" || q.status==="publicado") &&
+      typeof q.id==="string" && typeof q.pergunta==="string" &&
+      Array.isArray(q.alternativas) && q.alternativas.length>=2 &&
+      q.alternativas.some(a=>a.id===q.resposta_correta);
+  }
+  async function init(){
+    updateProgress();
+    try{
+      const response=await fetch("./content/semana-01.json",{cache:"no-store"});
+      if(!response.ok) throw new Error("Banco indisponível");
+      const data=await response.json();
+      const approved=(Array.isArray(data.perguntas)?data.perguntas:[]).filter(eligible).sort((a,b)=>a.id.localeCompare(b.id));
+      if(approved.length){
+        demoMode=false;
+        const index=((dayNumber(currentDate)-dayNumber("2026-01-01"))%approved.length+approved.length)%approved.length;
+        render(approved[index]);
+        $("bank-status").textContent="Conteúdo aprovado • "+approved.length+" pergunta(s) disponível(is).";
+      } else {
+        render(DEMO);
+        $("bank-status").textContent="Modo demonstrativo: o banco editorial ainda não possui perguntas aprovadas. Rascunhos não são exibidos.";
+      }
+    }catch(e){
+      render(DEMO);
+      $("bank-status").textContent="Modo demonstrativo: não foi possível carregar o banco editorial. Nenhum rascunho foi exibido.";
+    }
+  }
+  $("reset").addEventListener("click",()=>{
+    if(history[currentDate]){delete history[currentDate];saveHistory();}
+    answered=false;feedbackEl.replaceChildren();feedbackEl.className="feedback";
+    [...optionsEl.children].forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong");});
   });
-  document.getElementById("share").addEventListener("click",async()=>{
-    const text="📖 MISSÃO 365 — Um desafio para fortalecer seu conhecimento bíblico!\n\nVocê está convidado(a) a participar: responda à pergunta do dia, confira a explicação e aprofunde seu conhecimento da Palavra de Deus.\n\n👉 Acesse agora: https://diegomli.github.io/missao-365/\n\nCompartilhe com amigos e familiares. Vamos aprender a Bíblia juntos!";
-    try { if(navigator.share) await navigator.share({title:"Missão 365",text}); else if(navigator.clipboard){await navigator.clipboard.writeText(text);alert("Desafio copiado para compartilhar!");} else alert(text); } catch(e) {}
+  $("share").addEventListener("click",async()=>{
+    const shareText="📖 MISSÃO 365 — Um desafio para fortalecer seu conhecimento bíblico!\n\nResponda à pergunta do dia, confira a explicação e aprofunde seu conhecimento da Palavra de Deus.\n\n👉 Acesse agora: https://diegomli.github.io/missao-365/\n\nCompartilhe com amigos e familiares. Vamos aprender a Bíblia juntos!";
+    try{if(navigator.share)await navigator.share({title:"Missão 365",text:shareText});else if(navigator.clipboard){await navigator.clipboard.writeText(shareText);alert("Desafio copiado para compartilhar!");}else alert(shareText);}catch(e){}
   });
+  init();
 })();
 </script>
 </body></html>
