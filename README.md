@@ -50,6 +50,8 @@ missao365_mvp/
 ├── index.html
 ├── README.md
 ├── LICENSE
+├── content/
+│   └── semana-01.json
 └── docs/
     ├── BACKLOG-E-VALIDACAO.md
     ├── CONTEUDO-E-REVISAO.md
@@ -62,7 +64,7 @@ missao365_mvp/
 
 ## Limitações atuais
 
-- O aplicativo ainda apresenta apenas uma pergunta estática; o banco editorial preliminar da primeira semana está em `docs/SEMANA-01-BANCO-EDITORIAL.md`, sem integração ao jogo nem aprovação humana. O esquema de dados e o fluxo de aprovação estão documentados, mas ainda não há banco dinâmico nem carregamento automático.
+- O aplicativo ainda apresenta apenas uma pergunta estática. As sete perguntas preliminares estão documentadas em `docs/SEMANA-01-BANCO-EDITORIAL.md` e estruturadas em `content/semana-01.json`, todas com status `rascunho` e revisões pendentes. O arquivo JSON foi validado estruturalmente, mas ainda não está integrado ao jogo nem aprovado para publicação. Não há banco dinâmico nem carregamento automático.
 - Sem painel editorial, banco de perguntas, conta, ranking, analytics, sincronização ou backend.
 - O botão “Refazer desafio” reinicia a pergunta atual; não avança para outro dia.
 - Não foi publicado em domínio público nem testado em aparelhos físicos nesta entrega.
