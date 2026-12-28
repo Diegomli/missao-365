@@ -63,13 +63,15 @@ missao365_mvp/
     └── SEMANA-01-BANCO-EDITORIAL.md
 ```
 
-## Limitações atuais
+## Estado atual e limitações
 
-- O aplicativo ainda apresenta apenas uma pergunta estática. As sete perguntas preliminares estão documentadas em `docs/SEMANA-01-BANCO-EDITORIAL.md` e estruturadas em `content/semana-01.json`, todas com status `rascunho` e revisões pendentes. O arquivo JSON foi validado estruturalmente, mas ainda não está integrado ao jogo nem aprovado para publicação. Não há banco dinâmico nem carregamento automático.
-- Sem painel editorial, banco dinâmico ativo, conta, ranking, analytics, sincronização ou backend. As regras de integração segura do banco editorial estão especificadas em 'docs/PLANO-DE-INTEGRACAO.md', mas ainda não foram ativadas no aplicativo.
-- O botão “Refazer desafio” reinicia a pergunta atual; não avança para outro dia.
-- Não foi publicado em domínio público nem testado em aparelhos físicos nesta entrega.
-- Não há cobrança habilitada.
+- O aplicativo carrega `content/semana-01.json` e aceita exclusivamente perguntas com status `aprovado` ou `publicado`, validando os campos essenciais. As sete perguntas atuais continuam em `rascunho`, portanto não são exibidas.
+- Enquanto não houver perguntas aprovadas, o site mantém Enoque como conteúdo demonstrativo. Esse conteúdo não deve ser confundido com uma pergunta aprovada.
+- A seleção diária é determinística pela data local do navegador. A pergunta muda automaticamente na mudança do dia local quando houver mais de uma pergunta aprovada disponível.
+- O progresso é salvo em `localStorage` no próprio dispositivo; não há conta, sincronização, analytics ou envio das respostas para servidor. Limpar os dados do navegador apaga esse progresso.
+- O botão “Refazer desafio” limpa a tentativa do dia atual, permitindo responder novamente.
+- As regras e critérios de integração estão documentados em `docs/PLANO-DE-INTEGRACAO.md`. A revisão humana das sete perguntas continua pendente.
+- Ao abrir o arquivo diretamente por `file://`, o navegador pode bloquear a leitura do JSON; nesse caso, o site permanece em modo demonstrativo. No GitHub Pages, o carregamento ocorre pela mesma origem do site.
 
 ## Licenças e direitos
 
