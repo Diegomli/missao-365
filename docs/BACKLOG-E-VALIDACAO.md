@@ -11,6 +11,7 @@
 ## P1 — validação do hábito, sem cobrar
 
 - [x] Preparar rascunho editorial de 7 perguntas em `docs/SEMANA-01-BANCO-EDITORIAL.md` (aguardando revisão humana; não equivale a aprovação/publicação).
+- [x] Estruturar as 7 fichas em `content/semana-01.json` e validar IDs, alternativas, gabaritos, campos obrigatórios e estados de revisão; conteúdo continua em rascunho.
 - [ ] Revisar as 7 fichas com revisor bíblico e teológico batista antes de integrar ao aplicativo.
 - [ ] Implementar seleção diária determinística e navegação entre dias, com fuso horário claramente definido.
 - [ ] Criar botão de feedback editorial (“encontrei erro”); não coletar dados pessoais nesta fase.
