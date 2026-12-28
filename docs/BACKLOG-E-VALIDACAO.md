@@ -13,7 +13,7 @@
 - [x] Preparar rascunho editorial de 7 perguntas em `docs/SEMANA-01-BANCO-EDITORIAL.md` (aguardando revisão humana; não equivale a aprovação/publicação).
 - [x] Estruturar as 7 fichas em `content/semana-01.json` e validar IDs, alternativas, gabaritos, campos obrigatórios e estados de revisão; conteúdo continua em rascunho.
 - [ ] Revisar as 7 fichas com revisor bíblico e teológico batista antes de integrar ao aplicativo.
-- [ ] Implementar seleção diária determinística e navegação entre dias, com fuso horário claramente definido (regras especificadas em 'docs/PLANO-DE-INTEGRACAO.md').
+- [x] Implementar seleção diária determinística por data local, filtro exclusivo de perguntas aprovadas/publicadas e progresso local sem cadastro. A interface mantém Enoque como demonstração enquanto não houver perguntas aprovadas; navegação automática ocorre na mudança da data local.
 - [ ] Criar botão de feedback editorial (“encontrei erro”); não coletar dados pessoais nesta fase.
 - [ ] Rodar teste moderado com 10–15 pessoas voluntárias de diferentes faixas de familiaridade bíblica.
 - [ ] Medir manualmente: compreensão da pergunta, conclusão, clareza da explicação, vontade de voltar amanhã e confiança no conteúdo.
