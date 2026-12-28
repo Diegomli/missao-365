@@ -54,6 +54,8 @@ missao365_mvp/
     ├── BACKLOG-E-VALIDACAO.md
     ├── CONTEUDO-E-REVISAO.md
     ├── PADRAO-EDITORIAL.md
+    ├── ESQUEMA-DE-CONTEUDO.json
+    ├── FLUXO-DE-APROVACAO.md
     ├── PESQUISA-PUBLICA-E-LICENCAS.md
     └── SEMANA-01-BANCO-EDITORIAL.md
 ```
