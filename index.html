@@ -41,7 +41,7 @@ footer{max-width:760px;margin:20px auto 0;padding:0 18px;color:#77808c;font-size
   </div>
   <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
   <div class="actions"><button class="btn secondary" id="reset" type="button">Refazer desafio</button><button class="btn primary" id="share" type="button">Compartilhar desafio</button></div>
-  <div class="note"><strong>Referência:</strong> Gênesis 5:21–24.<br><strong>Critério editorial:</strong> leitura histórico-contextual, com compromisso com a autoridade das Escrituras e revisão doutrinária alinhada à Declaração Doutrinária da Convenção Batista Brasileira.</div>
+  <div class="note"><strong>Critério editorial:</strong> leitura histórico-contextual, com compromisso com a autoridade das Escrituras e revisão doutrinária alinhada à Declaração Doutrinária da Convenção Batista Brasileira.</div>
 </section>
 <footer>Missão 365 • Protótipo gratuito de validação • Conteúdo demonstrativo sujeito à revisão editorial antes da publicação.</footer></main>
 <script>
@@ -72,7 +72,7 @@ footer{max-width:760px;margin:20px auto 0;padding:0 18px;color:#77808c;font-size
     buttons.forEach(b=>{b.disabled=false;b.classList.remove("correct","wrong")});
   });
   document.getElementById("share").addEventListener("click",async()=>{
-    const text="Desafio Missão 365: Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus? A) Gênesis 4 B) Gênesis 5 C) Gênesis 6 D) Gênesis 7. Referência: Gênesis 5:21–24.";
+    const text="Desafio Missão 365: Em qual capítulo de Gênesis está a genealogia que registra Enoque e relata que ele andou com Deus? A) Gênesis 4 B) Gênesis 5 C) Gênesis 6 D) Gênesis 7. Responda e confira a explicação!";
     try { if(navigator.share) await navigator.share({title:"Missão 365",text}); else if(navigator.clipboard){await navigator.clipboard.writeText(text);alert("Desafio copiado para compartilhar!");} else alert(text); } catch(e) {}
   });
 })();
