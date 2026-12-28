@@ -21,7 +21,7 @@ Não é necessário instalar Node, banco de dados ou servidor. O estado da respo
 
 **Checagem textual:** a localização e a afirmação sobre Enoque correspondem a Gênesis 5:21–24. A pergunta não depende de uma tradução específica porque não reproduz o texto integral de uma versão bíblica.
 
-**Alinhamento editorial:** a proposta respeita a Escritura como autoridade e evita afirmar detalhes que o trecho não informa. A Declaração Doutrinária da CBB deve orientar a linha editorial geral; este item é uma pergunta factual de leitura bíblica, não uma exposição de doutrina. Ainda requer leitura final de um revisor humano batista antes de aprovação editorial. Consulte `docs/CONTEUDO-E-REVISAO.md` e o padrão obrigatório em `docs/PADRAO-EDITORIAL.md`.
+**Alinhamento editorial:** a proposta respeita a Escritura como autoridade e evita afirmar detalhes que o trecho não informa. A Declaração Doutrinária da CBB deve orientar a linha editorial geral; este item é uma pergunta factual de leitura bíblica, não uma exposição de doutrina. Ainda requer leitura final de um revisor humano batista antes de aprovação editorial. Consulte `docs/CONTEUDO-E-REVISAO.md`, o padrão obrigatório em `docs/PADRAO-EDITORIAL.md` e o fluxo humano em `docs/FLUXO-DE-APROVACAO.md`.
 
 ## Publicação gratuita pelo GitHub Pages
 
@@ -60,7 +60,7 @@ missao365_mvp/
 
 ## Limitações atuais
 
-- O aplicativo ainda apresenta apenas uma pergunta estática; o banco editorial preliminar da primeira semana está em `docs/SEMANA-01-BANCO-EDITORIAL.md`, sem integração ao jogo nem aprovação humana.
+- O aplicativo ainda apresenta apenas uma pergunta estática; o banco editorial preliminar da primeira semana está em `docs/SEMANA-01-BANCO-EDITORIAL.md`, sem integração ao jogo nem aprovação humana. O esquema de dados e o fluxo de aprovação estão documentados, mas ainda não há banco dinâmico nem carregamento automático.
 - Sem painel editorial, banco de perguntas, conta, ranking, analytics, sincronização ou backend.
 - O botão “Refazer desafio” reinicia a pergunta atual; não avança para outro dia.
 - Não foi publicado em domínio público nem testado em aparelhos físicos nesta entrega.
